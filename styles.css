@@ -297,3 +297,12 @@ button.lk{border:0;background:none;padding-inline:0}
 /* Five nav links: keep the name on one line at phone width. */
 .brand{white-space:nowrap}
 @media (max-width:420px){ .nav{gap:14px} .nav a[href="#contact"]{display:none} }
+/* Case study pairs: a laptop shot beside a phone shot (wide), or two phone shots side by side (phones). */
+.pair figure img{display:block}
+.pair.wide{grid-template-columns:3fr 1fr;align-items:start}
+.chapter > .pair.phones{grid-column:5/span 7;grid-template-columns:1fr 1fr}
+@media (max-width:860px){
+  .pair.wide{grid-template-columns:1fr}
+  .pair.wide figure:last-child{max-width:320px}
+  .chapter > .pair.phones{grid-column:1/-1;grid-template-columns:1fr 1fr}
+}

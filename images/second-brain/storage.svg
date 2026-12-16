@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="Inter, system-ui, sans-serif">
+  <title>How Second Brain saves data</title>
+  <desc>Every feature reads and writes through one storage layer. The layer uses either the local adapter or the sync adapter. The sync adapter keeps localStorage as an offline copy and mirrors each key to Supabase, which merges edits from different devices.</desc>
+  <rect width="1200" height="560" fill="#F3F3EF"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#121417"/></marker>
+  </defs>
+  <g font-size="15" fill="#5A5F66" font-family="IBM Plex Mono, monospace">
+    <text x="60" y="52">FEATURES</text>
+    <text x="60" y="222">ONE TYPED STORAGE LAYER</text>
+    <text x="60" y="352">ADAPTERS</text>
+    <text x="60" y="472">WHERE DATA LIVES</text>
+  </g>
+  <g font-size="18" fill="#121417">
+    <g>
+      <rect x="60" y="70" width="140" height="56" rx="8" fill="#fff" stroke="#D2D4CE"/><text x="130" y="104" text-anchor="middle">Tasks</text>
+      <rect x="216" y="70" width="140" height="56" rx="8" fill="#fff" stroke="#D2D4CE"/><text x="286" y="104" text-anchor="middle">Notes</text>
+      <rect x="372" y="70" width="140" height="56" rx="8" fill="#fff" stroke="#D2D4CE"/><text x="442" y="104" text-anchor="middle">Links</text>
+      <rect x="528" y="70" width="140" height="56" rx="8" fill="#fff" stroke="#D2D4CE"/><text x="598" y="104" text-anchor="middle">Streaks</text>
+      <rect x="684" y="70" width="140" height="56" rx="8" fill="#fff" stroke="#D2D4CE"/><text x="754" y="104" text-anchor="middle">Projects</text>
+      <rect x="840" y="70" width="140" height="56" rx="8" fill="#fff" stroke="#D2D4CE"/><text x="910" y="104" text-anchor="middle">Goals</text>
+      <rect x="996" y="70" width="144" height="56" rx="8" fill="#fff" stroke="#D2D4CE"/><text x="1068" y="104" text-anchor="middle">Settings</text>
+    </g>
+    <path d="M600 132V172" stroke="#121417" stroke-width="2" marker-end="url(#a)"/>
+    <text x="616" y="158" font-size="15" fill="#5A5F66">read and write by key</text>
+    <rect x="60" y="234" width="1080" height="64" rx="8" fill="#121417"/>
+    <text x="600" y="273" text-anchor="middle" fill="#F3F3EF" font-weight="600">store: read, write, subscribe</text>
+    <path d="M330 304V354" stroke="#121417" stroke-width="2" marker-end="url(#a)"/>
+    <path d="M870 304V354" stroke="#121417" stroke-width="2" marker-end="url(#a)"/>
+    <rect x="60" y="364" width="540" height="64" rx="8" fill="#fff" stroke="#D2D4CE"/>
+    <text x="330" y="402" text-anchor="middle">Local adapter (first version)</text>
+    <rect x="620" y="364" width="520" height="64" rx="8" fill="#fff" stroke="#2B7699" stroke-width="2"/>
+    <text x="880" y="402" text-anchor="middle">Sync adapter (added later)</text>
+    <path d="M330 434V474" stroke="#121417" stroke-width="2" marker-end="url(#a)"/>
+    <path d="M760 434L520 478" stroke="#2B7699" stroke-width="2" marker-end="url(#a)"/>
+    <path d="M990 434V474" stroke="#2B7699" stroke-width="2" marker-end="url(#a)"/>
+    <rect x="60" y="484" width="540" height="56" rx="8" fill="#fff" stroke="#D2D4CE"/>
+    <text x="330" y="518" text-anchor="middle">localStorage, the offline copy</text>
+    <rect x="620" y="484" width="520" height="56" rx="8" fill="#fff" stroke="#2B7699" stroke-width="2"/>
+    <text x="880" y="518" text-anchor="middle">Supabase, merges edits from each device</text>
+  </g>
+</svg>
